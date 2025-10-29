@@ -1,0 +1,333 @@
+
+	Ingeniería en Sistemas de Información 
+Cátedra: 	Paradigmas programación III 	y 	lenguajes 	de 	Profesor: Mgter. Ing. Agustín Encina 
+Alumno: 	Agustin Luciano Barreyro	Fecha: 29/10/2025
+ 
+Duración máxima: 2.30 horas 💻 
+Instrucciones Generales: 
+ 
+●	Este examen es interactivo y se compone de varias decisiones que tomarás a lo largo del camino. 
+●	Siga las instrucciones cuidadosamente en cada punto de decisión. 
+●	La puntuación total se basará en las decisiones tomadas y en la implementación de las tareas relacionadas con cada opción. 
+●	No se permiten consultas en línea ni colaboración con otros estudiantes ni con un transformador generativo preentrenado. 
+📜 NARRATIVA DE LA AVENTURA 
+Has sido contratado por una startup tecnológica que necesita urgentemente un proyecto web funcional. Tu misión es demostrar tus habilidades como desarrollador full-stack navegando por diferentes desafíos. Cada decisión que tomes definirá tu camino y las tecnologías que dominarás. 
+¡Tu reputación como desarrollador está en juego! 🎯 
+⚔ PARTE 1: DESAFÍOS TEÓRICOS (20 puntos) 
+ 
+🎲 ELECCIÓN DE MISIÓN INICIAL 
+Antes de comenzar tu proyecto, el equipo técnico necesita evaluar tus conocimientos fundamentales. Elige tu ruta de especialización: 
+ Elige tu Proyecto (tildar la opción que vas a desarrollar): 
+ Ruta A: desarrolla el grupo A de preguntas. 
+
+🌐 RUTA A: "El Arquitecto Web" (Fundamentos y Estructura) 
+Desafío 1 - Arquitectura de la Web (5 puntos) 
+El CTO te pregunta durante la reunión inicial... 
+
+Dibuja y explica detalladamente la arquitectura Cliente-Servidor. Incluye: 
+●	Componentes principales 
+●	Flujo de comunicación 
+●	Protocolos involucrados 
+●	Ejemplo práctico con un caso real 
+
+Desafío 2 - Maestría en CSS (5 puntos) 
+El diseñador UX necesita claridad en la nomenclatura... 
+Explica la diferencia entre selectores de clase y selectores de ID en CSS: 
+●	¿Cuándo usar cada uno? 
+●	Nivel de especificidad 
+●	Proporciona 2 ejemplos prácticos de cada uno aplicados a una interfaz real 
+Desafío 3 - Fundamentos de JavaScript (5 puntos) 
+El líder técnico evalúa tu comprensión de JS... 
+Explica el concepto de variables en JavaScript: 
+●	Propósito y utilidad 
+●	Diferencias entre var, let y const 
+●	Proporciona 3 ejemplos mostrando scope y hoisting 
+Desafío 4 - Introducción a PHP (5 puntos) 
+El backend developer senior te hace una pregunta clave... 
+¿Qué es PHP y cuál es su rol en el desarrollo web moderno? 
+●	Características principales 
+●	Diferencias con lenguajes frontend 
+●	Ejemplo de código PHP integrado en HTML (procesamiento de formulario) 
+ 
+🎨 PARTE 2: PROYECTO PRÁCTICO (80 puntos - distribuidos en 4 niveles) 
+🗺 Nivel 1 : ELECCIÓN DE PROYECTO BASE (20 puntos) 
+⚠  REGLA CRÍTICA DE NOMENCLATURA: Todos los archivos, carpetas, clases, funciones, tablas, etc., deben usar como prefijo tus iniciales. 
+Ejemplo: Si eres María González López (MGL): 
+●	📁 Carpeta: mgl_assets/ 
+●	📄 CSS: mgl_estilos.css 
+●	🗄 Base de datos: mgl_parcial_plp3 
+●	📊 Tabla: mgl_usuarios 
+●	⚙ Función: function mgl_validar() 
+●	🖼 Imagen: mgl_logo.png 
+●	🎯 Clase CSS: .mgl-header 
+ 
+🎯 MISIÓN PRINCIPAL - Elige tu Proyecto (tildar la opción que vas a desarrollar): 
+
+Opción C: "QuizMaster" - Plataforma de Trivia.
+
+📚	
+C: "QuizMaster" - Plataforma de Trivia 
+Una institución educativa quiere gamificar el aprendizaje 
+Requisitos Funcionales: 
+●	Sistema de preguntas con múltiple opción (mínimo 15 preguntas) 
+●	Validación de respuestas en tiempo real 
+●	Sistema de puntuación y temporizador 
+●	Tabla de mejores puntajes (stored en BD) 
+●	Categorías temáticas con dificultad variable Requisitos No Funcionales: 
+●	Mínimo 3 secciones (inicio, juego, resultados) 
+●	Animaciones fluidas y feedback inmediato 
+●	Diseño responsive 
+●	Interfaz intuitiva sin instrucciones complejas 
+⚡ NIVEL 2: Interactividad con JavaScript (20 puntos) 📝 Documenta: Comenta la funcionalidad al inicio del archivo JS (3-5 líneas). 
+●	 (QuizMaster): 
+Implementar: Lógica de Juego Completa 
+●	Algoritmo de validación de respuestas 
+●	Sistema de puntuación progresiva 
+●	Temporizador con penalización 
+●	Feedback visual inmediato (correcto/incorrecto) 
+ 
+
+🔧 NIVEL 3: Backend con PHP (20 puntos) 
+⚠ OBLIGATORIO: Conexión e interacción con Base de Datos MySQL 
+📝 Documenta: Comenta la funcionalidad PHP implementada. 
+Implementación Requerida: 
+●	Banco de preguntas desde BD 
+●	Sistema de ranking persistente 
+●	Registro de partidas jugadas 📊 Base de Datos: 
+Crear con mínimo 2 tablas relacionadas: 
+●	Claves primarias y foráneas 
+●	Datos de prueba (mínimo 10 registros) Exportar: 
+●	[iniciales]_estructura.sql 
+●	[iniciales]_datos.sql 
+ 
+
+🎨 NIVEL 4: Diseño y Experiencia Visual (20 puntos) 📝 Documenta: Explica tus decisiones de diseño (paleta, tipografía, layout). 
+Requisitos Funcionales: 
+●	Paleta de colores coherente (4-5 colores) 
+●	Tipografía consistente (jerarquía clara) 
+●	Responsive: 3 breakpoints mínimo 
+●	Menú adaptativo (hamburguesa en mobile) Requisitos No Funcionales: 
+●	Transiciones suaves (hover, focus) 
+●	Loading states visibles 
+●	Contraste adecuado (accesibilidad) 
+●	Espaciado uniforme (grid/flexbox) 
+ 📦 ENTREGA FINAL 
+Estructura del Proyecto: 
+[INICIALES]_Parcial_PLP3/ 
+├── index.html (o index.php) 
+├── css/ 
+│   └── [iniciales]_estilos.css 
+├── js/ 
+│   └── [iniciales]_script.js 
+├── includes/ 
+│   └──[iniciales]_conexion.php 
+│ 
+├── [iniciales]_assets/ 
+│   └── images/ 
+│ 
+├── database/ 
+│   ├── [iniciales]_estructura.sql 
+│   └── [iniciales]_datos.sql 
+│ 
+├── docs/ 
+│   └── [APELLIDO]_[NOMBRE]_Parcial.pdf 
+└── README.md 
+
+
+📤 Método de Entrega: 
+1.	Archivo ZIP: [APELLIDO]_[NOMBRE]_PLP3.zip 
+2.	Repositorio GIT con commits descriptivos 
+3.	Subir a aula virtual dentro del tiempo del examen 
+🏆 EVALUACIÓN 
+Puntos Bonus (+10 máximo): 
+●	✨ Creatividad excepcional (+3) 
+●	🔒 Seguridad (prepared statements) (+2) 
+●	♿ Accesibilidad (ARIA, semántica) (+2) 
+●	📱 Features avanzadas (+3) 
+ 
+
+Penalizaciones: 
+●	❌ Sin nomenclatura de prefijos: -5 pts 
+●	❌ Código sin comentarios: -3 pts 
+●	❌ No funciona: -10 pts 
+●	❌ Plagio: 0 en el parcial 
+
+🎯 CHECKLIST FINAL 
+ Teoría completa 
+ Nomenclatura con prefijo 
+ Proyecto funcional 
+ BD exportada 
+ CSS responsive 
+ JavaScript comentado 
+ PHP con BD funcionando 
+ README.md claro 
+ GIT con commits 
+ ZIP correctamente nombrado 
+🚀 ¡ÉXITO, DESARROLLADOR! 
+🖖 ¡Que la fuerza del código esté contigo!
+                                           
+                                           
+                                            <---desarrollo de teoria--->
+PARTE 1: RESPUESTAS TEÓRICAS (20 puntos)
+Desafío 1 - Arquitectura de la Web (5 puntos)
+Arquitectura Cliente-Servidor:
+La arquitectura cliente-servidor es un modelo de comunicación donde dos entidades interactúan de forma asimétrica:
+Componentes Principales:
+
+Cliente: Aplicación que solicita recursos (navegador web, app móvil)
+Servidor: Sistema que proporciona recursos y procesa peticiones
+Red: Medio de comunicación (Internet)
+Base de Datos: Almacenamiento persistente de información
+
+Flujo de Comunicación:
+
+El cliente envía una petición (REQUEST) al servidor
+El servidor procesa la solicitud (consulta BD, ejecuta lógica)
+El servidor envía una respuesta (RESPONSE) al cliente
+El cliente renderiza/procesa la información recibida
+
+Protocolos Involucrados:
+
+HTTP/HTTPS: Protocolo de transferencia de hipertexto (puerto 80/443)
+TCP/IP: Protocolo de control de transmisión
+DNS: Sistema de nombres de dominio
+SQL: Lenguaje de consulta a bases de datos
+
+Ejemplo Práctico:
+Cuando un usuario accede a Facebook:
+
+Cliente (navegador) solicita www.facebook.com vía HTTP
+DNS resuelve la IP del servidor de Facebook
+Servidor recibe la petición, consulta la BD del usuario
+Servidor genera HTML/CSS/JS con el feed personalizado
+Cliente recibe y renderiza la página en el navegador
+
+
+Desafío 2 - Maestría en CSS (5 puntos)
+Selectores de Clase vs ID:
+Selectores de CLASE (.clase)
+
+Se definen con punto: .mi-clase
+Pueden reutilizarse múltiples veces en el documento
+Menor especificidad (10 puntos)
+Uso: elementos que comparten estilos comunes
+
+Selectores de ID (#id)
+
+Se definen con numeral: #mi-id
+Deben ser únicos en el documento
+Mayor especificidad (100 puntos)
+Uso: elementos únicos, anclas, JavaScript
+
+Ejemplos Prácticos:
+css/* CLASES - Para elementos repetibles */
+.btn-primary {
+    background-color: #007bff;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+.card-producto {
+    border: 1px solid #ddd;
+    box-shadow: 0 2px 4px rgba(0,0,0,0.1);
+}
+
+/* IDs - Para elementos únicos */
+#header-principal {
+    position: fixed;
+    top: 0;
+    width: 100%;
+    z-index: 1000;
+}
+
+#modal-login {
+    display: none;
+    position: fixed;
+}
+
+Desafío 3 - Fundamentos de JavaScript (5 puntos)
+Variables en JavaScript:
+Propósito: Las variables son contenedores que almacenan datos en memoria para ser utilizados y manipulados durante la ejecución del programa.
+Diferencias entre var, let y const:
+CaracterísticavarletconstScopeFunciónBloqueBloqueHoistingSí (undefined)Sí (TDZ)Sí (TDZ)ReasignaciónSíSíNoRedeclaraciónSíNoNo
+Ejemplos con Scope y Hoisting:
+javascript// Ejemplo 1: VAR - Function Scope y Hoisting
+console.log(edad); // undefined (hoisting)
+var edad = 25;
+
+function ejemplo1() {
+    if (true) {
+        var nombre = "Juan";
+    }
+    console.log(nombre); // "Juan" - accesible fuera del if
+}
+
+// Ejemplo 2: LET - Block Scope
+function ejemplo2() {
+    if (true) {
+        let apellido = "Pérez";
+        console.log(apellido); // "Pérez"
+    }
+    // console.log(apellido); // ERROR: no definido
+}
+
+let contador = 0;
+contador = 5; // Permitido
+
+// Ejemplo 3: CONST - Block Scope e Inmutable
+const PI = 3.14159;
+// PI = 3.14; // ERROR: no se puede reasignar
+
+const usuario = { nombre: "Ana" };
+usuario.nombre = "María"; // Permitido (muta el objeto)
+// usuario = {}; // ERROR: no se puede reasignar
+
+Desafío 4 - Introducción a PHP (5 puntos)
+¿Qué es PHP?
+PHP (Hypertext Preprocessor) es un lenguaje de programación del lado del servidor diseñado específicamente para desarrollo web. Se ejecuta en el servidor y genera HTML dinámico.
+Características Principales:
+
+Interpretado: No requiere compilación
+Multiplataforma: Windows, Linux, macOS
+Open Source: Gratuito y de código abierto
+Integración con BD: MySQL, PostgreSQL, MongoDB
+Sintaxis similar a C: Fácil de aprender
+
+Diferencias con Lenguajes Frontend:
+Frontend (JS)Backend (PHP)Se ejecuta en el navegadorSe ejecuta en el servidorVisible para el usuarioCódigo no visibleManipula DOMGenera HTML dinámicoAsíncrono (AJAX)Síncrono por defecto
+Ejemplo - Procesamiento de Formulario:
+php<!DOCTYPE html>
+<html>
+<head>
+    <title>Formulario de Contacto</title>
+</head>
+<body>
+    <?php
+    // Procesamiento del formulario
+    if ($_SERVER["REQUEST_METHOD"] == "POST") {
+        $nombre = htmlspecialchars($_POST['nombre']);
+        $email = filter_var($_POST['email'], FILTER_SANITIZE_EMAIL);
+        $mensaje = htmlspecialchars($_POST['mensaje']);
+        
+        // Validación
+        if (!empty($nombre) && filter_var($email, FILTER_VALIDATE_EMAIL)) {
+            echo "<div class='success'>";
+            echo "<h2>¡Gracias, $nombre!</h2>";
+            echo "<p>Tu mensaje ha sido recibido.</p>";
+            echo "<p>Te responderemos a: $email</p>";
+            echo "</div>";
+        } else {
+            echo "<p class='error'>Por favor completa todos los campos correctamente.</p>";
+        }
+    }
+    ?>
+    
+    <form method="POST" action="<?php echo htmlspecialchars($_SERVER["PHP_SELF"]); ?>">
+        <input type="text" name="nombre" placeholder="Tu nombre" required>
+        <input type="email" name="email" placeholder="Tu email" required>
+        <textarea name="mensaje" placeholder="Tu mensaje" required></textarea>
+        <button type="submit">Enviar</button>
+    </form>
+</body>
+</html>
+
